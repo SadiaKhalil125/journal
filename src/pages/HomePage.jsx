@@ -23,7 +23,7 @@ function HomePage() {
       <section className="hero-banner">
         <div>
           <p className="eyebrow">React practice showcase</p>
-          <h2>A focused app that demonstrates layout, state, routing, and side effects in one place.</h2>
+          <h2>A notes and journal app that demonstrates layout, state, routing, and side effects in one place.</h2>
         </div>
         <div className="hero-badge">
           <strong>{featuredItem.title}</strong>
